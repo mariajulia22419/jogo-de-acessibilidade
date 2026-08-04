@@ -1,0 +1,86 @@
+/* Estilos Gerais (Tema Claro Padrão) */
+:root {
+    --bg-color: #f4f4f9;
+    --text-color: #333333;
+    --card-bg: #ffffff;
+    --primary-color: #0056b3;
+    --font-size-base: 16px;
+}
+
+/* Tema Escuro (Alto Contraste) */
+body.modo-escuro {
+    --bg-color: #121212;
+    --text-color: #ffffff;
+    --card-bg: #1e1e1e;
+    --primary-color: #bb86fc;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-size: var(--font-size-base);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    transition: background-color 0.3s, color 0.3s, font-size 0.2s;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.grupo-controle {
+    margin: 15px 0;
+}
+
+button {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.objetivos ul {
+    list-style: none;
+    padding: 0;
+}
+
+.objetivos li {
+    padding: 8px 0;
+    font-weight: bold;
+}
+
+.objetivos li.concluido {
+    color: #2e7d32;
+}
+
+body.modo-escuro .objetivos li.concluido {
+    color: #81c784;
+}
+
+#mensagem-vitoria {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #d4edda;
+    color: #155724;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.oculto {
+    display: none;
+}
