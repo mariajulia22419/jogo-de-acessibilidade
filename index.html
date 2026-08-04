@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio de Acessibilidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>🎮 Desafio da Acessibilidade</h1>
+        <p class="instrucao">Ajuste a interface para tornar este painel acessível e vença o jogo!</p>
+
+        <section class="painel-controles">
+            <h2>Painel de Ajustes</h2>
+            
+            <div class="grupo-controle">
+                <span>Tamanho da Fonte:</span>
+                <button id="btn-aumentar">Aumentar Texto (A+)</button>
+                <button id="btn-diminuir">Diminuir Texto (A-)</button>
+            </div>
+
+            <div class="grupo-controle">
+                <span>Tema:</span>
+                <button id="btn-tema">Ativar Modo Escuro 🌙</button>
+            </div>
+        </section>
+
+        <section class="objetivos">
+            <h2>Missões de Acessibilidade:</h2>
+            <ul>
+                <li id="missao-fonte">❌ Ajustar o tamanho do texto (Aumentar ou Diminuir)</li>
+                <li id="missao-tema">❌ Alternar o modo de contraste (Claro/Escuro)</li>
+            </ul>
+        </section>
+
+        <div id="mensagem-vitoria" class="oculto">
+            🏆 Parabéns! Você tornou a interface acessível para o usuário!
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
